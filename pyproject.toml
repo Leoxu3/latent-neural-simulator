@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0,<71"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "latent-neural-simulator"
+version = "0.1.0"
+description = "Latent-space neural simulator with VAE and Transformer dynamics"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "pyyaml",
+    "pygame",
+    "tqdm",
+    "imageio",
+    "imageio-ffmpeg",
+    "Pillow",
+    "Box2D",
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "."

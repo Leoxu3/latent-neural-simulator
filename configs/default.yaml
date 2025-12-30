@@ -1,0 +1,7 @@
+ppm: 20
+w: 15
+h: 15
+wall_thickness: 0.5
+ball_radius: 1
+time_step: 0.05
+latent_dim: 16
